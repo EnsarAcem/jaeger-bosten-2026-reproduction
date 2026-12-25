@@ -1,0 +1,14 @@
+# Authors' data: download from https://osf.io/gnbve/, do not redistribute
+data clean.csv
+*.csv.gz
+Data/
+
+# Cached model fits (large, rebuilt by the script)
+results/check2_cache/
+
+# R and system clutter
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
